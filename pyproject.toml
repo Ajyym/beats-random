@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "beats-random"
+version = "0.1.0"
+description = "Does your Solana trading strategy beat random buying after all costs? Paper only."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = []
+keywords = ["solana", "paper-trading", "backtesting", "memecoin", "strategy-testing"]
+
+[project.scripts]
+beats-random = "beats_random.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["beats_random"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
