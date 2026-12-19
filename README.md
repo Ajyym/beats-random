@@ -8,12 +8,16 @@ Paper only. There is no wallet, no private key and no way to place an order.
 
 ## Try it in a minute
 
-You need Python 3.12 or newer. From this folder:
+You need [Python](https://www.python.org/downloads/) 3.12 or newer. On a Mac or Linux, open a terminal and run:
 
 ```bash
-pip install .
+python3 -m venv beats
+source beats/bin/activate
+pip install https://github.com/Ajyym/beats-random/releases/download/v0.1.0/beats_random-0.1.0-py3-none-any.whl
 beats-random demo
 ```
+
+On Windows, use `py -m venv beats` and `beats\Scripts\activate` for the first two lines. Next time, run only the activate line before you use it.
 
 The demo uses made-up prices that are pure luck, so no strategy should pass. It also makes `my_strategy.py` for you to change.
 
